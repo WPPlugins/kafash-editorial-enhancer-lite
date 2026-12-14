@@ -1,0 +1,23 @@
+#toplevel_page_kafee-workspace > a .wp-menu-image {
+    background-size: 19px auto;
+    transform-origin: center;
+}
+#toplevel_page_kafee-workspace > a:is(:hover, :focus-visible) .wp-menu-image {
+    filter: brightness(1.16) drop-shadow(0 0 3px currentColor);
+}
+#toplevel_page_kafee-workspace > a.current {
+    box-shadow: inset 3px 0 0 currentColor;
+}
+.rtl #toplevel_page_kafee-workspace > a.current {
+    box-shadow: inset -3px 0 0 currentColor;
+}
+@media (prefers-reduced-motion: no-preference) {
+    #toplevel_page_kafee-workspace > a .wp-menu-image { transition: filter 140ms ease; }
+}
+@keyframes kafee-menu-intro {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.12); }
+}
+@media (prefers-reduced-motion: reduce) {
+    #toplevel_page_kafee-workspace > a .wp-menu-image { transition: none; }
+}

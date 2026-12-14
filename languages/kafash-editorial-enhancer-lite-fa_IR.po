@@ -1,0 +1,940 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Kafash Editorial Enhancer 1.4.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: kafash-editorial-enhancer-lite.php:1817 kafash-editorial-enhancer-lite.php:676
+msgid "(no title)"
+msgstr "بدون عنوان"
+
+#: kafash-editorial-enhancer-lite.php:958
+msgid "A short quotation from an article."
+msgstr "یک نقل‌قول کوتاه از مقاله."
+
+#: kafash-editorial-enhancer-lite.php:2391
+msgid "AE Quote"
+msgstr "نقل‌قول تحریریه"
+
+#: includes/class-workspace.php:119 includes/class-workspace.php:82 kafash-editorial-enhancer-lite.php:731 kafash-editorial-enhancer-lite.php:873
+msgid "Accent"
+msgstr "رنگ تأکیدی"
+
+#: includes/class-workspace.php:95 kafash-editorial-enhancer-lite.php:734
+msgid "Accent color"
+msgstr "رنگ تأکیدی"
+
+#: includes/class-workspace.php:223
+msgid "Access denied."
+msgstr "دسترسی مجاز نیست."
+
+#: kafash-editorial-enhancer-lite.php:666
+msgid "Add"
+msgstr "افزودن"
+
+#: kafash-editorial-enhancer-lite.php:853
+msgid "Add FAQ item"
+msgstr "افزودن پرسش متداول"
+
+#: admin/typography.php:12
+msgid "Admin Interface Typography"
+msgstr "تایپوگرافی رابط مدیریت"
+
+#: includes/class-workspace.php:103 kafash-editorial-enhancer-lite.php:634 kafash-editorial-enhancer-lite.php:776
+msgid "After first paragraph"
+msgstr "بعد از پاراگراف اول"
+
+#: kafash-editorial-enhancer-lite.php:847 kafash-editorial-enhancer-lite.php:848 kafash-editorial-enhancer-lite.php:937 kafash-editorial-enhancer-lite.php:938
+msgid "Answer"
+msgstr "پاسخ"
+
+#: kafash-editorial-enhancer-lite.php:848 kafash-editorial-enhancer-lite.php:938
+msgid "Answer…"
+msgstr "پاسخ…"
+
+#: kafash-editorial-enhancer-lite.php:1192
+msgid "Appearance"
+msgstr "ظاهر"
+
+#: kafash-editorial-enhancer-lite.php:1188
+msgid "Apply configured site defaults to this article form?"
+msgstr "پیش‌فرض‌های سایت در فرم این مقاله اعمال شوند؟"
+
+#: kafash-editorial-enhancer-lite.php:533
+msgid "Apply site defaults"
+msgstr "اعمال پیش‌فرض‌های سایت"
+
+#: kafash-editorial-enhancer-lite.php:1207
+msgid "Article added."
+msgstr "مقاله اضافه شد."
+
+#: kafash-editorial-enhancer-lite.php:501
+msgid "Article settings · saved individually"
+msgstr "تنظیمات اختصاصی مقاله"
+
+#: includes/class-workspace.php:112 kafash-editorial-enhancer-lite.php:804
+msgid "Auto"
+msgstr "خودکار"
+
+#: kafash-editorial-enhancer-lite.php:627
+msgid "Auto-insert (unless [kafee_related])"
+msgstr "درج خودکار در صورت نبود [kafee_related]"
+
+#: kafash-editorial-enhancer-lite.php:763
+msgid "Auto-insert (unless [kafee_toc])"
+msgstr "درج خودکار در صورت نبود [kafee_toc]"
+
+#: kafash-editorial-enhancer-lite.php:817
+msgid "Auto-insert at end (unless [kafee_faq])"
+msgstr "درج خودکار در انتها در صورت نبود [kafee_faq]"
+
+#: admin/typography.php:30
+msgid "Automatic uses local Vazirmatn for Persian and Arabic admin users and the current admin font for other languages."
+msgstr "حالت خودکار برای کاربران با زبان مدیریت فارسی یا عربی از وزیرمتن محلی و در سایر زبان‌ها از فونت جاری مدیریت استفاده می‌کند."
+
+#: admin/typography.php:14
+msgid "Automatic — Recommended"
+msgstr "خودکار — پیشنهادشده"
+
+#: admin/workspace.php:43 includes/class-workspace.php:254 kafash-editorial-enhancer-lite.php:526
+msgid "Available"
+msgstr "در دسترس"
+
+#: admin/workspace.php:65
+msgid "Available to editors"
+msgstr "در دسترس ویراستاران"
+
+#: includes/class-workspace.php:80 kafash-editorial-enhancer-lite.php:867
+msgid "Background"
+msgstr "پس‌زمینه"
+
+#: includes/class-workspace.php:92 kafash-editorial-enhancer-lite.php:743
+msgid "Background color"
+msgstr "رنگ پس‌زمینه"
+
+#: includes/class-workspace.php:91 kafash-editorial-enhancer-lite.php:738
+msgid "Background type"
+msgstr "نوع پس‌زمینه"
+
+#: includes/class-workspace.php:104 kafash-editorial-enhancer-lite.php:635 kafash-editorial-enhancer-lite.php:778
+msgid "Before first H2"
+msgstr "قبل از اولین عنوان H2"
+
+#: includes/class-workspace.php:263
+msgid "Block editor"
+msgstr "ویرایشگر بلوکی"
+
+#: includes/class-workspace.php:81 kafash-editorial-enhancer-lite.php:870
+msgid "Border"
+msgstr "حاشیه"
+
+#: includes/class-workspace.php:125 kafash-editorial-enhancer-lite.php:752
+msgid "Bottom → Top"
+msgstr "پایین به بالا"
+
+#: includes/class-workspace.php:83 kafash-editorial-enhancer-lite.php:882
+msgid "Button background"
+msgstr "پس‌زمینهٔ دکمه"
+
+#: includes/class-workspace.php:89 kafash-editorial-enhancer-lite.php:876
+msgid "Button style"
+msgstr "سبک دکمه"
+
+#: includes/class-workspace.php:84 kafash-editorial-enhancer-lite.php:885
+msgid "Button text"
+msgstr "متن دکمه"
+
+#: includes/class-workspace.php:115 kafash-editorial-enhancer-lite.php:826 kafash-editorial-enhancer-lite.php:862
+msgid "Card"
+msgstr "کارت"
+
+#: kafash-editorial-enhancer-lite.php:785
+msgid "Card (boxed)"
+msgstr "کارت کادردار"
+
+#: includes/class-workspace.php:116 kafash-editorial-enhancer-lite.php:642
+msgid "Cards"
+msgstr "کارت‌ها"
+
+#: admin/workspace.php:124
+msgid "Changelog"
+msgstr "تاریخچهٔ تغییرات"
+
+#: admin/typography.php:8
+msgid "Choose fonts independently for the plugin interface and its public components."
+msgstr "فونت رابط مدیریت و اجزای عمومی افزونه را جداگانه انتخاب کنید."
+
+#: admin/workspace.php:120
+msgid "Choose which modules are available to editors."
+msgstr "ماژول‌های در دسترس ویراستاران را انتخاب کنید."
+
+#: includes/class-workspace.php:263
+msgid "Classic editor"
+msgstr "ویرایشگر کلاسیک"
+
+#: kafash-editorial-enhancer-lite.php:922
+msgid "Clear"
+msgstr "پاک کردن"
+
+#: includes/class-workspace.php:63 kafash-editorial-enhancer-lite.php:782
+msgid "Collapsible"
+msgstr "باز و بسته‌شدنی"
+
+#: includes/class-workspace.php:25
+msgid "Collect common questions and publish clear answers."
+msgstr "پرسش‌های متداول را گردآوری کنید و پاسخ روشن بدهید."
+
+#: includes/class-workspace.php:73 kafash-editorial-enhancer-lite.php:646
+msgid "Columns (cards)"
+msgstr "تعداد ستون‌های کارت‌ها"
+
+#: kafash-editorial-enhancer-lite.php:1195
+msgid "Configure this module"
+msgstr "تنظیمات این ماژول"
+
+#: admin/workspace.php:126
+msgid "Copied to clipboard."
+msgstr "در کلیپ‌بورد کپی شد."
+
+#: admin/workspace.php:108 kafash-editorial-enhancer-lite.php:921
+msgid "Copy"
+msgstr "کپی"
+
+#: admin/workspace.php:50
+msgid "Copy a shortcode for your next article."
+msgstr "شورت‌کد مقالهٔ بعدی را کپی کنید."
+
+#: admin/workspace.php:117
+msgid "Copy system information"
+msgstr "کپی اطلاعات سامانه"
+
+#: admin/workspace.php:28
+msgid "Create a post"
+msgstr "ایجاد نوشته"
+
+#: includes/class-workspace.php:26
+msgid "Curate relevant next reads."
+msgstr "مطالب مرتبط برای ادامهٔ مطالعه انتخاب کنید."
+
+#: admin/typography.php:17
+msgid "Custom Existing Font"
+msgstr "فونت سفارشی موجود"
+
+#: includes/class-workspace.php:254
+msgid "DOM"
+msgstr "DOM"
+
+#: includes/class-workspace.php:233
+msgid "Dashboard"
+msgstr "داشبورد"
+
+#: includes/class-workspace.php:235 kafash-editorial-enhancer-lite.php:504
+msgid "Default settings"
+msgstr "تنظیمات پیش‌فرض"
+
+#: includes/class-workspace.php:79 kafash-editorial-enhancer-lite.php:860
+msgid "Default style"
+msgstr "سبک پیش‌فرض"
+
+#: kafash-editorial-enhancer-lite.php:1189
+msgid "Defaults applied. Save the article to keep these changes."
+msgstr "پیش‌فرض‌ها اعمال شدند. مقاله را ذخیره کنید."
+
+#: admin/workspace.php:71
+msgid "Defaults prefill new articles. Existing articles use their saved values. In an article, Apply site defaults copies the configured values into its form for review before saving."
+msgstr "پیش‌فرض‌ها فرم مقاله‌های تازه را پر می‌کنند. مقاله‌های موجود از مقادیر ذخیره‌شده استفاده می‌کنند. برای بررسی پیش‌فرض‌ها در مقالهٔ موجود، آن‌ها را در فرم مقاله اعمال کنید و سپس ذخیره کنید."
+
+#: kafash-editorial-enhancer-lite.php:1191
+msgid "Disabled for this article"
+msgstr "غیرفعال برای این مقاله"
+
+#: admin/workspace.php:43 kafash-editorial-enhancer-lite.php:526
+msgid "Disabled sitewide"
+msgstr "غیرفعال در کل سایت"
+
+#: admin/workspace.php:55
+msgid "Disabling a module pauses its automatic output and its shortcodes across the site. Saved article settings are retained."
+msgstr "غیرفعال‌کردن ماژول نمایش خودکار و شورت‌کدهای آن را در کل سایت متوقف می‌کند. تنظیمات مقاله‌ها حفظ می‌شوند."
+
+#: admin/workspace.php:31
+msgid "Dismiss"
+msgstr "بستن"
+
+#: kafash-editorial-enhancer-lite.php:1193
+msgid "Display settings"
+msgstr "تنظیمات نمایش"
+
+#: includes/class-workspace.php:177 kafash-editorial-enhancer-lite.php:502
+msgid "Documentation"
+msgstr "مستندات"
+
+#: includes/class-workspace.php:263
+msgid "Editor"
+msgstr "ویرایشگر"
+
+#: includes/class-workspace.php:268
+msgid "Editor assets"
+msgstr "فایل‌های ویرایشگر"
+
+#: kafash-editorial-enhancer-lite.php:508 kafash-editorial-enhancer-lite.php:721
+msgid "Editorial styling"
+msgstr "ظاهر محتوای تحریریه"
+
+#: kafash-editorial-enhancer-lite.php:815
+msgid "Enable FAQ"
+msgstr "فعال‌سازی پرسش‌های متداول"
+
+#: kafash-editorial-enhancer-lite.php:761
+msgid "Enable TOC"
+msgstr "فعال‌سازی فهرست مطالب"
+
+#: kafash-editorial-enhancer-lite.php:519
+msgid "Enable enhancements for this article"
+msgstr "فعال‌سازی بهبودها برای این مقاله"
+
+#: kafash-editorial-enhancer-lite.php:624
+msgid "Enable recommended articles"
+msgstr "فعال‌سازی مقالات پیشنهادی"
+
+#: kafash-editorial-enhancer-lite.php:1190
+msgid "Enabled for this article"
+msgstr "فعال برای این مقاله"
+
+#: includes/class-workspace.php:106 kafash-editorial-enhancer-lite.php:636
+msgid "End of content"
+msgstr "انتهای محتوا"
+
+#: kafash-editorial-enhancer-lite.php:928
+msgid "Enter a product ID or SKU…"
+msgstr "شناسه یا SKU محصول را وارد کنید…"
+
+#: kafash-editorial-enhancer-lite.php:1204
+msgid "Enter a valid ID or SKU for this field."
+msgstr "شناسه یا SKU معتبر وارد کنید."
+
+#: kafash-editorial-enhancer-lite.php:931
+msgid "Enter an ID or SKU manually if live search is unavailable."
+msgstr "اگر جست‌وجوی زنده در دسترس نبود، شناسه یا SKU را دستی وارد کنید."
+
+#: kafash-editorial-enhancer-lite.php:665
+msgid "Enter an ID or a link such as ?p=123…"
+msgstr "شناسه یا پیوندی مانند ‎?p=123‎ را وارد کنید…"
+
+#: kafash-editorial-enhancer-lite.php:690
+msgid "Examples:"
+msgstr "نمونه‌ها"
+
+#: admin/typography.php:33
+msgid "Existing font family name"
+msgstr "نام خانوادهٔ فونت موجود"
+
+#: includes/class-workspace.php:25
+msgid "FAQ"
+msgstr "پرسش‌های متداول"
+
+#: includes/class-workspace.php:67 kafash-editorial-enhancer-lite.php:836
+msgid "FAQ accent"
+msgstr "رنگ تأکیدی پرسش‌های متداول"
+
+#: includes/class-workspace.php:66 kafash-editorial-enhancer-lite.php:830
+msgid "FAQ background"
+msgstr "پس‌زمینهٔ پرسش‌های متداول"
+
+#: includes/class-workspace.php:68 kafash-editorial-enhancer-lite.php:833
+msgid "FAQ border"
+msgstr "حاشیهٔ پرسش‌های متداول"
+
+#: kafash-editorial-enhancer-lite.php:1201
+msgid "FAQ item"
+msgstr "پرسش متداول"
+
+#: kafash-editorial-enhancer-lite.php:1200
+msgid "FAQ items"
+msgstr "تعداد پرسش‌ها"
+
+#: includes/class-workspace.php:65 kafash-editorial-enhancer-lite.php:823
+msgid "FAQ style"
+msgstr "سبک پرسش‌های متداول"
+
+#: includes/class-workspace.php:64 kafash-editorial-enhancer-lite.php:818
+msgid "FAQ title"
+msgstr "عنوان پرسش‌های متداول"
+
+#: includes/class-workspace.php:28
+msgid "Feature a WooCommerce product in an article."
+msgstr "محصول ووکامرس را در متن مقاله معرفی کنید."
+
+#: includes/class-workspace.php:118 kafash-editorial-enhancer-lite.php:827
+msgid "Filled"
+msgstr "پس‌زمینه‌دار"
+
+#: admin/typography.php:23
+msgid "Font mode"
+msgstr "حالت انتخاب فونت"
+
+#: kafash-editorial-enhancer-lite.php:1038 kafash-editorial-enhancer-lite.php:1039 kafash-editorial-enhancer-lite.php:1669 kafash-editorial-enhancer-lite.php:568
+msgid "Frequently Asked Questions"
+msgstr "سوالات متداول"
+
+#: admin/typography.php:12
+msgid "Frontend Typography"
+msgstr "تایپوگرافی بخش عمومی"
+
+#: kafash-editorial-enhancer-lite.php:918 kafash-editorial-enhancer-lite.php:919
+msgid "Generated shortcode:"
+msgstr "شورت‌کد تولیدشده"
+
+#: includes/class-workspace.php:29
+msgid "Give notable passages a consistent style."
+msgstr "برای نقل‌قول‌ها ظاهر یکدستی انتخاب کنید."
+
+#: includes/class-workspace.php:121 kafash-editorial-enhancer-lite.php:741
+msgid "Gradient"
+msgstr "طیف رنگ"
+
+#: includes/class-workspace.php:94 kafash-editorial-enhancer-lite.php:747
+msgid "Gradient direction"
+msgstr "جهت طیف رنگ"
+
+#: includes/class-workspace.php:93 kafash-editorial-enhancer-lite.php:745
+msgid "Gradient second color"
+msgstr "رنگ دوم طیف"
+
+#: includes/class-workspace.php:127 kafash-editorial-enhancer-lite.php:769
+msgid "H2 + H3"
+msgstr "H2 و H3"
+
+#: includes/class-workspace.php:128 kafash-editorial-enhancer-lite.php:770
+msgid "H2 + H3 + H4"
+msgstr "H2، H3 و H4"
+
+#: includes/class-workspace.php:97 kafash-editorial-enhancer-lite.php:722
+msgid "H2 color"
+msgstr "رنگ عنوان H2"
+
+#: includes/class-workspace.php:126 kafash-editorial-enhancer-lite.php:768
+msgid "H2 only"
+msgstr "فقط H2"
+
+#: includes/class-workspace.php:30
+msgid "Heading styling"
+msgstr "استایل عنوان‌ها"
+
+#: includes/class-workspace.php:238
+msgid "Help & documentation"
+msgstr "راهنما و مستندات"
+
+#: includes/class-workspace.php:111 kafash-editorial-enhancer-lite.php:805
+msgid "Horizontal scroll"
+msgstr "اسکرول افقی"
+
+#: includes/trait-editor-search.php:98
+msgid "In stock"
+msgstr "موجود"
+
+#: includes/class-workspace.php:59 kafash-editorial-enhancer-lite.php:766
+msgid "Include headings"
+msgstr "سطح عنوان‌ها"
+
+#: admin/typography.php:15
+msgid "Inherit Theme Font — Default"
+msgstr "ارث‌بری فونت قالب — پیش‌فرض"
+
+#: admin/typography.php:15
+msgid "Inherit WordPress Admin Font"
+msgstr "ارث‌بری فونت مدیریت وردپرس"
+
+#: admin/typography.php:46
+msgid "Inherit mode previews the admin context here. On the public page it follows the actual theme."
+msgstr "در حالت ارث‌بری، اینجا فونت محیط مدیریت نمایش داده می‌شود. در صفحهٔ عمومی، فونت از قالب و محل نمایش پیروی می‌کند."
+
+#: includes/class-workspace.php:69 includes/class-workspace.php:76
+msgid "Insert automatically"
+msgstr "درج خودکار"
+
+#: includes/class-workspace.php:27
+msgid "Keep data readable on narrow screens."
+msgstr "خوانایی داده‌ها را در نمایشگر باریک حفظ کنید."
+
+#: kafash-editorial-enhancer-lite.php:954 kafash-editorial-enhancer-lite.php:956 kafash-editorial-enhancer-lite.php:958
+msgid "Layout preview"
+msgstr "پیش‌نمایش چیدمان"
+
+#: includes/class-workspace.php:122 kafash-editorial-enhancer-lite.php:749
+msgid "Left → Right"
+msgstr "چپ به راست"
+
+#: includes/class-workspace.php:24
+msgid "Let readers jump to important sections."
+msgstr "دسترسی سریع خوانندگان به بخش‌های مقاله را فراهم کنید."
+
+#: admin/typography.php:37
+msgid "Live typography preview"
+msgstr "پیش‌نمایش زندهٔ تایپوگرافی"
+
+#: admin/workspace.php:9
+msgid "Manage the tools your editors use to structure articles."
+msgstr "ابزارهایی را مدیریت کنید که ویراستاران برای ساختاربندی مقاله به کار می‌برند."
+
+#: includes/class-workspace.php:107
+msgid "Manual"
+msgstr "دستی"
+
+#: kafash-editorial-enhancer-lite.php:637
+msgid "Manual ([kafee_related])"
+msgstr "دستی ([kafee_related])"
+
+#: kafash-editorial-enhancer-lite.php:779
+msgid "Manual ([kafee_toc])"
+msgstr "دستی ([kafee_toc])"
+
+#: kafash-editorial-enhancer-lite.php:895
+msgid "Medium"
+msgstr "متوسط"
+
+#: includes/class-workspace.php:108 kafash-editorial-enhancer-lite.php:730 kafash-editorial-enhancer-lite.php:825 kafash-editorial-enhancer-lite.php:864
+msgid "Minimal"
+msgstr "ساده"
+
+#: kafash-editorial-enhancer-lite.php:786
+msgid "Minimal (no box)"
+msgstr "ساده و بدون کادر"
+
+#: kafash-editorial-enhancer-lite.php:799
+msgid "Minimal (row separators)"
+msgstr "ساده با جداکنندهٔ ردیف"
+
+#: kafash-editorial-enhancer-lite.php:643
+msgid "Minimal list"
+msgstr "فهرست ساده"
+
+#: includes/class-workspace.php:60 kafash-editorial-enhancer-lite.php:772
+msgid "Minimum headings"
+msgstr "حداقل تعداد عنوان‌ها"
+
+#: includes/class-workspace.php:78 kafash-editorial-enhancer-lite.php:802
+msgid "Mobile behavior"
+msgstr "نحوهٔ نمایش در موبایل"
+
+#: includes/class-workspace.php:234
+msgid "Modules"
+msgstr "ماژول‌ها"
+
+#: kafash-editorial-enhancer-lite.php:1203
+msgid "Move down"
+msgstr "انتقال به پایین"
+
+#: kafash-editorial-enhancer-lite.php:1202
+msgid "Move up"
+msgstr "انتقال به بالا"
+
+#: kafash-editorial-enhancer-lite.php:501
+msgid "New article · site defaults prefilled"
+msgstr "مقالهٔ تازه با پیش‌فرض‌های سایت"
+
+#: admin/workspace.php:87
+msgid "No"
+msgstr "خیر"
+
+#: kafash-editorial-enhancer-lite.php:1198 kafash-editorial-enhancer-lite.php:685
+msgid "No related posts selected yet."
+msgstr "هنوز مقالهٔ مرتبطی انتخاب نشده است."
+
+#: kafash-editorial-enhancer-lite.php:1210
+msgid "No results found."
+msgstr "نتیجه‌ای پیدا نشد."
+
+#: kafash-editorial-enhancer-lite.php:893
+msgid "None"
+msgstr "هیچ‌کدام"
+
+#: includes/class-workspace.php:253
+msgid "Not active"
+msgstr "غیرفعال"
+
+#: kafash-editorial-enhancer-lite.php:1197
+msgid "Open Kafash Editorial Enhancer"
+msgstr "باز کردن Kafash Editorial Enhancer"
+
+#: admin/workspace.php:122 admin/workspace.php:27
+msgid "Open a post, find Kafash Editorial Enhancer below the editor and enable the tools you need."
+msgstr "نوشته‌ای را باز کنید و در بخش Kafash Editorial Enhancer زیر ویرایشگر ابزارهای لازم را فعال کنید."
+
+#: admin/workspace.php:51
+msgid "Open shortcode library"
+msgstr "باز کردن کتابخانهٔ شورت‌کد"
+
+#: includes/trait-editor-search.php:98
+msgid "Out of stock"
+msgstr "ناموجود"
+
+#: includes/class-workspace.php:114 kafash-editorial-enhancer-lite.php:879
+msgid "Outline"
+msgstr "حاشیه‌دار"
+
+#: includes/class-workspace.php:70 kafash-editorial-enhancer-lite.php:821
+msgid "Output FAQ schema (JSON-LD)"
+msgstr "تولید اسکیمای پرسش‌های متداول (JSON-LD)"
+
+#: kafash-editorial-enhancer-lite.php:508
+msgid "Overview"
+msgstr "نمای کلی"
+
+#: includes/class-workspace.php:252
+msgid "PHP"
+msgstr "PHP"
+
+#: includes/class-workspace.php:267
+msgid "Persian catalog"
+msgstr "ترجمهٔ فارسی"
+
+#: admin/workspace.php:106
+msgid "Place this in a Shortcode block. Enable the matching module on the article first."
+msgstr "این عبارت را در بلوک شورت‌کد بگذارید. ابتدا ماژول مربوط را برای مقاله فعال کنید."
+
+#: includes/class-workspace.php:261
+msgid "Plugin"
+msgstr "افزونه"
+
+#: admin/workspace.php:85 admin/workspace.php:91
+msgid "Plugin default"
+msgstr "پیش‌فرض افزونه"
+
+#: includes/class-workspace.php:61 includes/class-workspace.php:74 kafash-editorial-enhancer-lite.php:632 kafash-editorial-enhancer-lite.php:774
+msgid "Position"
+msgstr "جایگاه"
+
+#: includes/trait-editor-search.php:133
+msgid "Post #%d"
+msgstr "نوشتهٔ شمارهٔ %d"
+
+#: includes/class-workspace.php:90 kafash-editorial-enhancer-lite.php:728
+msgid "Preset"
+msgstr "سبک آماده"
+
+#: includes/class-workspace.php:28
+msgid "Product box"
+msgstr "کادر محصول"
+
+#: kafash-editorial-enhancer-lite.php:913
+msgid "Product picker"
+msgstr "انتخاب محصول"
+
+#: kafash-editorial-enhancer-lite.php:845 kafash-editorial-enhancer-lite.php:846 kafash-editorial-enhancer-lite.php:935 kafash-editorial-enhancer-lite.php:936
+msgid "Question"
+msgstr "پرسش"
+
+#: kafash-editorial-enhancer-lite.php:846 kafash-editorial-enhancer-lite.php:936
+msgid "Question…"
+msgstr "پرسش…"
+
+#: admin/workspace.php:10 admin/workspace.php:119
+msgid "Quick start"
+msgstr "شروع سریع"
+
+#: includes/class-workspace.php:29
+msgid "Quote & pullquote"
+msgstr "نقل‌قول و نقل‌قول برجسته"
+
+#: kafash-editorial-enhancer-lite.php:727
+msgid "Quote style"
+msgstr "سبک نقل‌قول"
+
+#: includes/class-workspace.php:265
+msgid "REST URL configured"
+msgstr "نشانی REST تنظیم شده است"
+
+#: includes/class-workspace.php:85 kafash-editorial-enhancer-lite.php:888
+msgid "Radius (px)"
+msgstr "شعاع گوشه (پیکسل)"
+
+#: includes/class-workspace.php:26 kafash-editorial-enhancer-lite.php:1075 kafash-editorial-enhancer-lite.php:1076 kafash-editorial-enhancer-lite.php:1790 kafash-editorial-enhancer-lite.php:1946 kafash-editorial-enhancer-lite.php:423 kafash-editorial-enhancer-lite.php:606
+msgid "Recommended articles"
+msgstr "مقالات پیشنهادی"
+
+#: kafash-editorial-enhancer-lite.php:1206 kafash-editorial-enhancer-lite.php:680 kafash-editorial-enhancer-lite.php:849 kafash-editorial-enhancer-lite.php:939
+msgid "Remove"
+msgstr "حذف"
+
+#: admin/workspace.php:106
+msgid "Replace 123 with the product ID or use the sku parameter."
+msgstr "به‌جای ۱۲۳ شناسهٔ محصول را بگذارید یا از پارامتر sku استفاده کنید."
+
+#: admin/workspace.php:41 admin/workspace.php:62
+msgid "Requires an active WooCommerce installation."
+msgstr "به ووکامرس فعال نیاز دارد."
+
+#: kafash-editorial-enhancer-lite.php:796
+msgid "Responsive + styled tables"
+msgstr "جدول‌های واکنش‌گرا و طرح‌دار"
+
+#: includes/class-workspace.php:123 kafash-editorial-enhancer-lite.php:750
+msgid "Right → Left"
+msgstr "راست به چپ"
+
+#: includes/class-workspace.php:266
+msgid "SEO"
+msgstr "سئو"
+
+#: admin/typography.php:42
+msgid "Sample button"
+msgstr "دکمهٔ نمونه"
+
+#: admin/typography.php:38 kafash-editorial-enhancer-lite.php:958
+msgid "Sample heading"
+msgstr "عنوان نمونه"
+
+#: admin/typography.php:43
+msgid "Sample input"
+msgstr "ورودی نمونه"
+
+#: admin/typography.php:51
+msgid "Save typography"
+msgstr "ذخیرهٔ تایپوگرافی"
+
+#: kafash-editorial-enhancer-lite.php:1211
+msgid "Search failed. Try again or enter a value manually."
+msgstr "جست‌وجو ناموفق بود. دوباره تلاش کنید یا مقدار را دستی وارد کنید."
+
+#: kafash-editorial-enhancer-lite.php:661
+msgid "Search posts or pages by title or ID…"
+msgstr "جست‌وجوی نوشته یا برگه با عنوان یا شناسه…"
+
+#: kafash-editorial-enhancer-lite.php:914
+msgid "Search products by name, SKU, or ID…"
+msgstr "جست‌وجوی محصول با نام، SKU یا شناسه…"
+
+#: kafash-editorial-enhancer-lite.php:1209
+msgid "Searching…"
+msgstr "در حال جست‌وجو…"
+
+#: kafash-editorial-enhancer-lite.php:670
+msgid "Select a result to add it."
+msgstr "برای افزودن، یکی از نتایج را انتخاب کنید."
+
+#: kafash-editorial-enhancer-lite.php:1194
+msgid "Select articles"
+msgstr "انتخاب مقاله‌ها"
+
+#: kafash-editorial-enhancer-lite.php:657
+msgid "Select related articles and drag to reorder them."
+msgstr "مقالات مرتبط را انتخاب کنید و برای مرتب‌سازی آن‌ها را بکشید."
+
+#: kafash-editorial-enhancer-lite.php:1199
+msgid "Selected articles"
+msgstr "مقالات انتخاب‌شده"
+
+#: includes/class-workspace.php:30
+msgid "Set a consistent accent for article headings."
+msgstr "برای عنوان‌های مقاله رنگ تأکید یکدست تعیین کنید."
+
+#: admin/workspace.php:121
+msgid "Set optional defaults for new articles."
+msgstr "برای مقاله‌های تازه پیش‌فرض انتخاب کنید."
+
+#: admin/workspace.php:44 includes/class-workspace.php:175
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: includes/class-workspace.php:86 kafash-editorial-enhancer-lite.php:891
+msgid "Shadow"
+msgstr "سایه"
+
+#: admin/workspace.php:107
+msgid "Shortcode"
+msgstr "شورت‌کد"
+
+#: kafash-editorial-enhancer-lite.php:1212
+msgid "Shortcode copied."
+msgstr "شورت‌کد کپی شد."
+
+#: kafash-editorial-enhancer-lite.php:905
+msgid "Shortcode examples:"
+msgstr "نمونه‌های شورت‌کد"
+
+#: kafash-editorial-enhancer-lite.php:1208
+msgid "Shortcode generated."
+msgstr "شورت‌کد تولید شد."
+
+#: admin/workspace.php:49 includes/class-workspace.php:236
+msgid "Shortcode library"
+msgstr "کتابخانهٔ شورت‌کد"
+
+#: kafash-editorial-enhancer-lite.php:1213
+msgid "Shortcode selected. Use your keyboard to copy it."
+msgstr "شورت‌کد انتخاب شد. با صفحه‌کلید آن را کپی کنید."
+
+#: kafash-editorial-enhancer-lite.php:689 kafash-editorial-enhancer-lite.php:788
+msgid "Shortcode:"
+msgstr "شورت‌کد"
+
+#: includes/class-workspace.php:75 kafash-editorial-enhancer-lite.php:654
+msgid "Show excerpt (cards)"
+msgstr "نمایش خلاصه در کارت‌ها"
+
+#: includes/class-workspace.php:87 kafash-editorial-enhancer-lite.php:900
+msgid "Show price"
+msgstr "نمایش قیمت"
+
+#: includes/class-workspace.php:88 kafash-editorial-enhancer-lite.php:903
+msgid "Show rating"
+msgstr "نمایش امتیاز"
+
+#: includes/class-workspace.php:264
+msgid "Site locale"
+msgstr "زبان سایت"
+
+#: includes/class-workspace.php:120 kafash-editorial-enhancer-lite.php:732 kafash-editorial-enhancer-lite.php:894
+msgid "Soft"
+msgstr "ملایم"
+
+#: includes/class-workspace.php:113 kafash-editorial-enhancer-lite.php:740 kafash-editorial-enhancer-lite.php:878
+msgid "Solid"
+msgstr "یکدست"
+
+#: includes/class-workspace.php:117 kafash-editorial-enhancer-lite.php:863
+msgid "Split"
+msgstr "دوبخشی"
+
+#: includes/class-workspace.php:110 kafash-editorial-enhancer-lite.php:806
+msgid "Stack rows"
+msgstr "نمایش ردیف‌ها به‌صورت عمودی"
+
+#: admin/workspace.php:26
+msgid "Start with an article"
+msgstr "از یک مقاله شروع کنید"
+
+#: kafash-editorial-enhancer-lite.php:896
+msgid "Strong"
+msgstr "پررنگ"
+
+#: includes/class-workspace.php:72 kafash-editorial-enhancer-lite.php:640
+msgid "Style"
+msgstr "سبک"
+
+#: admin/workspace.php:123
+msgid "Support"
+msgstr "پشتیبانی"
+
+#: admin/workspace.php:115
+msgid "System information"
+msgstr "اطلاعات سامانه"
+
+#: admin/workspace.php:113 admin/workspace.php:19
+msgid "System overview"
+msgstr "وضعیت سامانه"
+
+#: includes/class-workspace.php:62 kafash-editorial-enhancer-lite.php:783
+msgid "TOC style"
+msgstr "سبک فهرست مطالب"
+
+#: includes/class-workspace.php:58 kafash-editorial-enhancer-lite.php:764
+msgid "TOC title"
+msgstr "عنوان فهرست مطالب"
+
+#: includes/class-workspace.php:24 kafash-editorial-enhancer-lite.php:1281 kafash-editorial-enhancer-lite.php:1398 kafash-editorial-enhancer-lite.php:588 kafash-editorial-enhancer-lite.php:986 kafash-editorial-enhancer-lite.php:987
+msgid "Table of Contents"
+msgstr "فهرست مطالب"
+
+#: includes/class-workspace.php:77 kafash-editorial-enhancer-lite.php:797
+msgid "Table style"
+msgstr "سبک جدول"
+
+#: includes/class-workspace.php:27
+msgid "Tables"
+msgstr "جدول‌ها"
+
+#: includes/class-workspace.php:96 kafash-editorial-enhancer-lite.php:736
+msgid "Text color (optional)"
+msgstr "رنگ متن (اختیاری)"
+
+#: admin/workspace.php:126
+msgid "Text selected. Copy it using your keyboard."
+msgstr "متن انتخاب شد. با صفحه‌کلید کپی کنید."
+
+#: includes/class-workspace.php:264
+msgid "Theme"
+msgstr "قالب"
+
+#: admin/typography.php:30
+msgid "Theme mode leaves typography to the surrounding page. Overrides affect only the plugin’s Table of Contents, FAQ, Related Posts and Product Box."
+msgstr "در حالت قالب، فونت از محیط نمایش به ارث می‌رسد. انتخاب فونت جایگزین فقط بر فهرست مطالب، پرسش‌های متداول، مقالات مرتبط و کادر محصول افزونه اثر می‌گذارد."
+
+#: kafash-editorial-enhancer-lite.php:1205
+msgid "This article is already selected or the list is full."
+msgstr "این مقاله قبلاً انتخاب شده است یا فهرست به حداکثر ظرفیت رسیده است."
+
+#: includes/class-workspace.php:71 kafash-editorial-enhancer-lite.php:629
+msgid "Title"
+msgstr "عنوان"
+
+#: includes/class-workspace.php:237
+msgid "Tools & diagnostics"
+msgstr "ابزار و عیب‌یابی"
+
+#: includes/class-workspace.php:105 kafash-editorial-enhancer-lite.php:777
+msgid "Top of content"
+msgstr "ابتدای محتوا"
+
+#: includes/class-workspace.php:124 kafash-editorial-enhancer-lite.php:751
+msgid "Top → Bottom"
+msgstr "بالا به پایین"
+
+#: admin/typography.php:7 admin/workspace.php:70
+msgid "Typography Settings"
+msgstr "تنظیمات تایپوگرافی"
+
+#: includes/class-workspace.php:254
+msgid "Unavailable"
+msgstr "در دسترس نیست"
+
+#: kafash-editorial-enhancer-lite.php:929
+msgid "Use"
+msgstr "استفاده"
+
+#: admin/workspace.php:95
+msgid "Use an empty quote text color"
+msgstr "رنگ متن نقل‌قول عمداً خالی باشد"
+
+#: includes/class-workspace.php:264
+msgid "User locale"
+msgstr "زبان کاربر"
+
+#: admin/typography.php:31
+msgid "Vazirmatn is bundled locally. Custom mode uses an existing font with a system fallback."
+msgstr "وزیرمتن به‌صورت محلی همراه افزونه است. حالت سفارشی از فونت موجود و در صورت نبود آن از فونت جایگزین سیستم استفاده می‌کند."
+
+#: kafash-editorial-enhancer-lite.php:1196 kafash-editorial-enhancer-lite.php:2168 kafash-editorial-enhancer-lite.php:2226
+msgid "View product"
+msgstr "مشاهده محصول"
+
+#: includes/class-workspace.php:253
+msgid "WooCommerce"
+msgstr "ووکامرس"
+
+#: admin/workspace.php:41 admin/workspace.php:62
+msgid "WooCommerce is active."
+msgstr "ووکامرس فعال است."
+
+#: includes/class-workspace.php:251
+msgid "WordPress"
+msgstr "وردپرس"
+
+#: admin/workspace.php:12
+msgid "Workspace sections"
+msgstr "بخش‌های محیط کار"
+
+#: admin/workspace.php:87
+msgid "Yes"
+msgstr "بله"
+
+#: kafash-editorial-enhancer-lite.php:668
+msgid "You can enter an ID manually and reorder the list."
+msgstr "می‌توانید شناسه را دستی وارد کنید و ترتیب فهرست را تغییر دهید."
+
+#: includes/class-workspace.php:109 kafash-editorial-enhancer-lite.php:800
+msgid "Zebra (stronger grid)"
+msgstr "ردیف‌های یکی‌درمیان با خطوط پررنگ‌تر"

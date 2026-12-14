@@ -1,0 +1,49 @@
+.ae-product-box{ max-width:var(--ae-p-max, 100%); background:var(--ae-p-bg); border:1px solid var(--ae-p-border); border-radius:var(--ae-p-radius); border-inline-start:4px solid var(--ae-p-accent); padding:14px; margin:18px 0; display:flex; gap:14px; align-items:center; color:var(--ae-p-text, inherit); }
+.ae-product-box *{ box-sizing:border-box; }
+.ae-product-box .ae-product-media{ flex:0 0 auto; }
+.ae-product-box .ae-product-content{ flex:1 1 auto; min-width:0; }
+.ae-product-box.ae-align-center{ margin-inline:auto; }
+.ae-product-box.ae-align-left{ margin-inline-end:auto; }
+.ae-product-box.ae-align-right{ margin-inline-start:auto; }
+.ae-product-box.ae-product-layout-reverse{ flex-direction:row-reverse; }
+.ae-product-box .ae-product-img{ width:var(--ae-p-img,92px); height:var(--ae-p-img,92px); object-fit:var(--ae-p-fit, contain); border-radius:calc(var(--ae-p-radius) - 4px); display:block; }
+.ae-product-box .ae-product-img--placeholder{ width:var(--ae-p-img,92px); height:var(--ae-p-img,92px); border-radius:calc(var(--ae-p-radius) - 4px); background:rgba(0,0,0,.04); }
+.ae-product-box .ae-product-badge{ display:inline-flex; align-items:center; padding:4px 10px; border-radius:999px; border:1px solid rgba(0,0,0,.08); background:rgba(0,0,0,.02); font-weight:900; font-size:12px; margin:0 0 8px; color:var(--ae-p-accent); }
+.ae-product-box .ae-product-title{ font-weight:900; line-height:1.4; margin-bottom:8px; }
+.ae-product-box .ae-product-title a{ text-decoration:none; color:var(--ae-p-title, inherit); }
+.ae-product-box .ae-product-meta{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:10px; color:var(--ae-p-meta, inherit); }
+.ae-product-box .ae-product-price{ font-weight:900; }
+.ae-product-box .ae-product-rating{ opacity:.9; }
+.ae-product-box .ae-product-desc{ margin:0 0 10px; opacity:.92; }
+.ae-product-box .ae-product-desc p{ margin:0 0 8px; }
+.ae-product-box .ae-product-desc p:last-child{ margin-bottom:0; }
+.ae-product-box.ae-shadow-0{ box-shadow:none; }
+.ae-product-box.ae-shadow-1{ box-shadow:0 10px 26px rgba(0,0,0,.06); }
+.ae-product-box.ae-shadow-2{ box-shadow:0 16px 40px rgba(0,0,0,.10); }
+.ae-product-box.ae-shadow-3{ box-shadow:0 22px 56px rgba(0,0,0,.14); }
+.ae-product-box .ae-product-btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 14px; border-radius:calc(var(--ae-p-radius) - 6px); font-weight:900; text-decoration:none; white-space:nowrap; }
+.ae-product-box .ae-product-btn-ico{ display:inline-flex; align-items:center; }
+.ae-product-box .ae-product-btn .ae-btn-ico{ display:block; }
+.ae-product-box.ae-btn-solid .ae-product-btn{ background:var(--ae-p-btn-bg); color:var(--ae-p-btn-text); }
+.ae-product-box.ae-btn-outline .ae-product-btn{ background:transparent; color:var(--ae-p-accent); border:2px solid var(--ae-p-accent); }
+.ae-product-box.ae-product-style-split{ align-items:stretch; }
+.ae-product-box.ae-product-style-split .ae-product-media{ align-self:stretch; display:flex; }
+.ae-product-box.ae-product-style-split .ae-product-link{ display:flex; align-items:center; }
+.ae-product-box.ae-product-style-split .ae-product-content{ border-inline-start:1px solid rgba(0,0,0,.08); padding-inline-start:14px; }
+.ae-product-box.ae-product-style-minimal{ background:transparent; box-shadow:none; border:1px dashed var(--ae-p-border); }
+.ae-product-box.ae-product-style-minimal .ae-product-btn{ padding:0; border:0; background:transparent; color:var(--ae-p-accent); border-bottom:1px dashed var(--ae-p-accent); border-radius:0; }
+.ae-product-box.ae-density-compact{ padding:12px; gap:12px; }
+.ae-product-box.ae-density-compact .ae-product-title{ margin-bottom:6px; }
+.ae-product-box.ae-density-compact .ae-product-meta{ margin-bottom:8px; }
+.ae-product-box.ae-density-compact .ae-product-btn{ padding:9px 12px; }
+@media (max-width:640px){ .ae-product-box{ align-items:flex-start; } .ae-product-box.ae-product-style-split .ae-product-content{ border-inline-start:0; padding-inline-start:0; } }
+@media (max-width: 420px) {
+    .ae-product-box,
+    .ae-product-box.ae-product-layout-reverse {
+        flex-wrap: wrap;
+    }
+    .ae-product-box .ae-product-content {
+        flex-basis: 100%;
+        overflow-wrap: anywhere;
+    }
+}

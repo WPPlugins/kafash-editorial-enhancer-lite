@@ -1,0 +1,10 @@
+Vazirmatn upstream release v33.003 (unmodified WOFF2 variable web font).
+https://github.com/rastikerdar/vazirmatn/releases/tag/v33.003
+https://github.com/rastikerdar/vazirmatn/blob/v33.003/fonts/webfonts/Vazirmatn%5Bwght%5D.woff2
+Bundled font license and copyright: see OFL.txt in this directory.
+The upstream WOFF2 name-table description attributes its Latin glyphs to
+Roboto Variable v3.004 (Apache License 2.0):
+https://github.com/davelab6/Roboto-Classic
+The Apache 2.0 license text is included as Roboto-APACHE-2.0.txt
+(upstream license: https://github.com/google/roboto/blob/main/LICENSE).
+The Vazirmatn AUTHORS.txt and OFL.txt files are retained from v33.003.

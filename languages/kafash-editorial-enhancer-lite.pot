@@ -1,0 +1,938 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Kafash Editorial Enhancer 1.4.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: kafash-editorial-enhancer-lite.php:1817 kafash-editorial-enhancer-lite.php:676
+msgid "(no title)"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:958
+msgid "A short quotation from an article."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:2391
+msgid "AE Quote"
+msgstr ""
+
+#: includes/class-workspace.php:119 includes/class-workspace.php:82 kafash-editorial-enhancer-lite.php:731 kafash-editorial-enhancer-lite.php:873
+msgid "Accent"
+msgstr ""
+
+#: includes/class-workspace.php:95 kafash-editorial-enhancer-lite.php:734
+msgid "Accent color"
+msgstr ""
+
+#: includes/class-workspace.php:223
+msgid "Access denied."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:666
+msgid "Add"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:853
+msgid "Add FAQ item"
+msgstr ""
+
+#: admin/typography.php:12
+msgid "Admin Interface Typography"
+msgstr ""
+
+#: includes/class-workspace.php:103 kafash-editorial-enhancer-lite.php:634 kafash-editorial-enhancer-lite.php:776
+msgid "After first paragraph"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:847 kafash-editorial-enhancer-lite.php:848 kafash-editorial-enhancer-lite.php:937 kafash-editorial-enhancer-lite.php:938
+msgid "Answer"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:848 kafash-editorial-enhancer-lite.php:938
+msgid "Answer…"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1192
+msgid "Appearance"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1188
+msgid "Apply configured site defaults to this article form?"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:533
+msgid "Apply site defaults"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1207
+msgid "Article added."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:501
+msgid "Article settings · saved individually"
+msgstr ""
+
+#: includes/class-workspace.php:112 kafash-editorial-enhancer-lite.php:804
+msgid "Auto"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:627
+msgid "Auto-insert (unless [kafee_related])"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:763
+msgid "Auto-insert (unless [kafee_toc])"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:817
+msgid "Auto-insert at end (unless [kafee_faq])"
+msgstr ""
+
+#: admin/typography.php:30
+msgid "Automatic uses local Vazirmatn for Persian and Arabic admin users and the current admin font for other languages."
+msgstr ""
+
+#: admin/typography.php:14
+msgid "Automatic — Recommended"
+msgstr ""
+
+#: admin/workspace.php:43 includes/class-workspace.php:254 kafash-editorial-enhancer-lite.php:526
+msgid "Available"
+msgstr ""
+
+#: admin/workspace.php:65
+msgid "Available to editors"
+msgstr ""
+
+#: includes/class-workspace.php:80 kafash-editorial-enhancer-lite.php:867
+msgid "Background"
+msgstr ""
+
+#: includes/class-workspace.php:92 kafash-editorial-enhancer-lite.php:743
+msgid "Background color"
+msgstr ""
+
+#: includes/class-workspace.php:91 kafash-editorial-enhancer-lite.php:738
+msgid "Background type"
+msgstr ""
+
+#: includes/class-workspace.php:104 kafash-editorial-enhancer-lite.php:635 kafash-editorial-enhancer-lite.php:778
+msgid "Before first H2"
+msgstr ""
+
+#: includes/class-workspace.php:263
+msgid "Block editor"
+msgstr ""
+
+#: includes/class-workspace.php:81 kafash-editorial-enhancer-lite.php:870
+msgid "Border"
+msgstr ""
+
+#: includes/class-workspace.php:125 kafash-editorial-enhancer-lite.php:752
+msgid "Bottom → Top"
+msgstr ""
+
+#: includes/class-workspace.php:83 kafash-editorial-enhancer-lite.php:882
+msgid "Button background"
+msgstr ""
+
+#: includes/class-workspace.php:89 kafash-editorial-enhancer-lite.php:876
+msgid "Button style"
+msgstr ""
+
+#: includes/class-workspace.php:84 kafash-editorial-enhancer-lite.php:885
+msgid "Button text"
+msgstr ""
+
+#: includes/class-workspace.php:115 kafash-editorial-enhancer-lite.php:826 kafash-editorial-enhancer-lite.php:862
+msgid "Card"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:785
+msgid "Card (boxed)"
+msgstr ""
+
+#: includes/class-workspace.php:116 kafash-editorial-enhancer-lite.php:642
+msgid "Cards"
+msgstr ""
+
+#: admin/workspace.php:124
+msgid "Changelog"
+msgstr ""
+
+#: admin/typography.php:8
+msgid "Choose fonts independently for the plugin interface and its public components."
+msgstr ""
+
+#: admin/workspace.php:120
+msgid "Choose which modules are available to editors."
+msgstr ""
+
+#: includes/class-workspace.php:263
+msgid "Classic editor"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:922
+msgid "Clear"
+msgstr ""
+
+#: includes/class-workspace.php:63 kafash-editorial-enhancer-lite.php:782
+msgid "Collapsible"
+msgstr ""
+
+#: includes/class-workspace.php:25
+msgid "Collect common questions and publish clear answers."
+msgstr ""
+
+#: includes/class-workspace.php:73 kafash-editorial-enhancer-lite.php:646
+msgid "Columns (cards)"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1195
+msgid "Configure this module"
+msgstr ""
+
+#: admin/workspace.php:126
+msgid "Copied to clipboard."
+msgstr ""
+
+#: admin/workspace.php:108 kafash-editorial-enhancer-lite.php:921
+msgid "Copy"
+msgstr ""
+
+#: admin/workspace.php:50
+msgid "Copy a shortcode for your next article."
+msgstr ""
+
+#: admin/workspace.php:117
+msgid "Copy system information"
+msgstr ""
+
+#: admin/workspace.php:28
+msgid "Create a post"
+msgstr ""
+
+#: includes/class-workspace.php:26
+msgid "Curate relevant next reads."
+msgstr ""
+
+#: admin/typography.php:17
+msgid "Custom Existing Font"
+msgstr ""
+
+#: includes/class-workspace.php:254
+msgid "DOM"
+msgstr ""
+
+#: includes/class-workspace.php:233
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-workspace.php:235 kafash-editorial-enhancer-lite.php:504
+msgid "Default settings"
+msgstr ""
+
+#: includes/class-workspace.php:79 kafash-editorial-enhancer-lite.php:860
+msgid "Default style"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1189
+msgid "Defaults applied. Save the article to keep these changes."
+msgstr ""
+
+#: admin/workspace.php:71
+msgid "Defaults prefill new articles. Existing articles use their saved values. In an article, Apply site defaults copies the configured values into its form for review before saving."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1191
+msgid "Disabled for this article"
+msgstr ""
+
+#: admin/workspace.php:43 kafash-editorial-enhancer-lite.php:526
+msgid "Disabled sitewide"
+msgstr ""
+
+#: admin/workspace.php:55
+msgid "Disabling a module pauses its automatic output and its shortcodes across the site. Saved article settings are retained."
+msgstr ""
+
+#: admin/workspace.php:31
+msgid "Dismiss"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1193
+msgid "Display settings"
+msgstr ""
+
+#: includes/class-workspace.php:177 kafash-editorial-enhancer-lite.php:502
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-workspace.php:263
+msgid "Editor"
+msgstr ""
+
+#: includes/class-workspace.php:268
+msgid "Editor assets"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:508 kafash-editorial-enhancer-lite.php:721
+msgid "Editorial styling"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:815
+msgid "Enable FAQ"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:761
+msgid "Enable TOC"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:519
+msgid "Enable enhancements for this article"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:624
+msgid "Enable recommended articles"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1190
+msgid "Enabled for this article"
+msgstr ""
+
+#: includes/class-workspace.php:106 kafash-editorial-enhancer-lite.php:636
+msgid "End of content"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:928
+msgid "Enter a product ID or SKU…"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1204
+msgid "Enter a valid ID or SKU for this field."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:931
+msgid "Enter an ID or SKU manually if live search is unavailable."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:665
+msgid "Enter an ID or a link such as ?p=123…"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:690
+msgid "Examples:"
+msgstr ""
+
+#: admin/typography.php:33
+msgid "Existing font family name"
+msgstr ""
+
+#: includes/class-workspace.php:25
+msgid "FAQ"
+msgstr ""
+
+#: includes/class-workspace.php:67 kafash-editorial-enhancer-lite.php:836
+msgid "FAQ accent"
+msgstr ""
+
+#: includes/class-workspace.php:66 kafash-editorial-enhancer-lite.php:830
+msgid "FAQ background"
+msgstr ""
+
+#: includes/class-workspace.php:68 kafash-editorial-enhancer-lite.php:833
+msgid "FAQ border"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1201
+msgid "FAQ item"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1200
+msgid "FAQ items"
+msgstr ""
+
+#: includes/class-workspace.php:65 kafash-editorial-enhancer-lite.php:823
+msgid "FAQ style"
+msgstr ""
+
+#: includes/class-workspace.php:64 kafash-editorial-enhancer-lite.php:818
+msgid "FAQ title"
+msgstr ""
+
+#: includes/class-workspace.php:28
+msgid "Feature a WooCommerce product in an article."
+msgstr ""
+
+#: includes/class-workspace.php:118 kafash-editorial-enhancer-lite.php:827
+msgid "Filled"
+msgstr ""
+
+#: admin/typography.php:23
+msgid "Font mode"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1038 kafash-editorial-enhancer-lite.php:1039 kafash-editorial-enhancer-lite.php:1669 kafash-editorial-enhancer-lite.php:568
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: admin/typography.php:12
+msgid "Frontend Typography"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:918 kafash-editorial-enhancer-lite.php:919
+msgid "Generated shortcode:"
+msgstr ""
+
+#: includes/class-workspace.php:29
+msgid "Give notable passages a consistent style."
+msgstr ""
+
+#: includes/class-workspace.php:121 kafash-editorial-enhancer-lite.php:741
+msgid "Gradient"
+msgstr ""
+
+#: includes/class-workspace.php:94 kafash-editorial-enhancer-lite.php:747
+msgid "Gradient direction"
+msgstr ""
+
+#: includes/class-workspace.php:93 kafash-editorial-enhancer-lite.php:745
+msgid "Gradient second color"
+msgstr ""
+
+#: includes/class-workspace.php:127 kafash-editorial-enhancer-lite.php:769
+msgid "H2 + H3"
+msgstr ""
+
+#: includes/class-workspace.php:128 kafash-editorial-enhancer-lite.php:770
+msgid "H2 + H3 + H4"
+msgstr ""
+
+#: includes/class-workspace.php:97 kafash-editorial-enhancer-lite.php:722
+msgid "H2 color"
+msgstr ""
+
+#: includes/class-workspace.php:126 kafash-editorial-enhancer-lite.php:768
+msgid "H2 only"
+msgstr ""
+
+#: includes/class-workspace.php:30
+msgid "Heading styling"
+msgstr ""
+
+#: includes/class-workspace.php:238
+msgid "Help & documentation"
+msgstr ""
+
+#: includes/class-workspace.php:111 kafash-editorial-enhancer-lite.php:805
+msgid "Horizontal scroll"
+msgstr ""
+
+#: includes/trait-editor-search.php:98
+msgid "In stock"
+msgstr ""
+
+#: includes/class-workspace.php:59 kafash-editorial-enhancer-lite.php:766
+msgid "Include headings"
+msgstr ""
+
+#: admin/typography.php:15
+msgid "Inherit Theme Font — Default"
+msgstr ""
+
+#: admin/typography.php:15
+msgid "Inherit WordPress Admin Font"
+msgstr ""
+
+#: admin/typography.php:46
+msgid "Inherit mode previews the admin context here. On the public page it follows the actual theme."
+msgstr ""
+
+#: includes/class-workspace.php:69 includes/class-workspace.php:76
+msgid "Insert automatically"
+msgstr ""
+
+#: includes/class-workspace.php:27
+msgid "Keep data readable on narrow screens."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:954 kafash-editorial-enhancer-lite.php:956 kafash-editorial-enhancer-lite.php:958
+msgid "Layout preview"
+msgstr ""
+
+#: includes/class-workspace.php:122 kafash-editorial-enhancer-lite.php:749
+msgid "Left → Right"
+msgstr ""
+
+#: includes/class-workspace.php:24
+msgid "Let readers jump to important sections."
+msgstr ""
+
+#: admin/typography.php:37
+msgid "Live typography preview"
+msgstr ""
+
+#: admin/workspace.php:9
+msgid "Manage the tools your editors use to structure articles."
+msgstr ""
+
+#: includes/class-workspace.php:107
+msgid "Manual"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:637
+msgid "Manual ([kafee_related])"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:779
+msgid "Manual ([kafee_toc])"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:895
+msgid "Medium"
+msgstr ""
+
+#: includes/class-workspace.php:108 kafash-editorial-enhancer-lite.php:730 kafash-editorial-enhancer-lite.php:825 kafash-editorial-enhancer-lite.php:864
+msgid "Minimal"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:786
+msgid "Minimal (no box)"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:799
+msgid "Minimal (row separators)"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:643
+msgid "Minimal list"
+msgstr ""
+
+#: includes/class-workspace.php:60 kafash-editorial-enhancer-lite.php:772
+msgid "Minimum headings"
+msgstr ""
+
+#: includes/class-workspace.php:78 kafash-editorial-enhancer-lite.php:802
+msgid "Mobile behavior"
+msgstr ""
+
+#: includes/class-workspace.php:234
+msgid "Modules"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1203
+msgid "Move down"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1202
+msgid "Move up"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:501
+msgid "New article · site defaults prefilled"
+msgstr ""
+
+#: admin/workspace.php:87
+msgid "No"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1198 kafash-editorial-enhancer-lite.php:685
+msgid "No related posts selected yet."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1210
+msgid "No results found."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:893
+msgid "None"
+msgstr ""
+
+#: includes/class-workspace.php:253
+msgid "Not active"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1197
+msgid "Open Kafash Editorial Enhancer"
+msgstr ""
+
+#: admin/workspace.php:122 admin/workspace.php:27
+msgid "Open a post, find Kafash Editorial Enhancer below the editor and enable the tools you need."
+msgstr ""
+
+#: admin/workspace.php:51
+msgid "Open shortcode library"
+msgstr ""
+
+#: includes/trait-editor-search.php:98
+msgid "Out of stock"
+msgstr ""
+
+#: includes/class-workspace.php:114 kafash-editorial-enhancer-lite.php:879
+msgid "Outline"
+msgstr ""
+
+#: includes/class-workspace.php:70 kafash-editorial-enhancer-lite.php:821
+msgid "Output FAQ schema (JSON-LD)"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:508
+msgid "Overview"
+msgstr ""
+
+#: includes/class-workspace.php:252
+msgid "PHP"
+msgstr ""
+
+#: includes/class-workspace.php:267
+msgid "Persian catalog"
+msgstr ""
+
+#: admin/workspace.php:106
+msgid "Place this in a Shortcode block. Enable the matching module on the article first."
+msgstr ""
+
+#: includes/class-workspace.php:261
+msgid "Plugin"
+msgstr ""
+
+#: admin/workspace.php:85 admin/workspace.php:91
+msgid "Plugin default"
+msgstr ""
+
+#: includes/class-workspace.php:61 includes/class-workspace.php:74 kafash-editorial-enhancer-lite.php:632 kafash-editorial-enhancer-lite.php:774
+msgid "Position"
+msgstr ""
+
+#: includes/trait-editor-search.php:133
+msgid "Post #%d"
+msgstr ""
+
+#: includes/class-workspace.php:90 kafash-editorial-enhancer-lite.php:728
+msgid "Preset"
+msgstr ""
+
+#: includes/class-workspace.php:28
+msgid "Product box"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:913
+msgid "Product picker"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:845 kafash-editorial-enhancer-lite.php:846 kafash-editorial-enhancer-lite.php:935 kafash-editorial-enhancer-lite.php:936
+msgid "Question"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:846 kafash-editorial-enhancer-lite.php:936
+msgid "Question…"
+msgstr ""
+
+#: admin/workspace.php:10 admin/workspace.php:119
+msgid "Quick start"
+msgstr ""
+
+#: includes/class-workspace.php:29
+msgid "Quote & pullquote"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:727
+msgid "Quote style"
+msgstr ""
+
+#: includes/class-workspace.php:265
+msgid "REST URL configured"
+msgstr ""
+
+#: includes/class-workspace.php:85 kafash-editorial-enhancer-lite.php:888
+msgid "Radius (px)"
+msgstr ""
+
+#: includes/class-workspace.php:26 kafash-editorial-enhancer-lite.php:1075 kafash-editorial-enhancer-lite.php:1076 kafash-editorial-enhancer-lite.php:1790 kafash-editorial-enhancer-lite.php:1946 kafash-editorial-enhancer-lite.php:423 kafash-editorial-enhancer-lite.php:606
+msgid "Recommended articles"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1206 kafash-editorial-enhancer-lite.php:680 kafash-editorial-enhancer-lite.php:849 kafash-editorial-enhancer-lite.php:939
+msgid "Remove"
+msgstr ""
+
+#: admin/workspace.php:106
+msgid "Replace 123 with the product ID or use the sku parameter."
+msgstr ""
+
+#: admin/workspace.php:41 admin/workspace.php:62
+msgid "Requires an active WooCommerce installation."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:796
+msgid "Responsive + styled tables"
+msgstr ""
+
+#: includes/class-workspace.php:123 kafash-editorial-enhancer-lite.php:750
+msgid "Right → Left"
+msgstr ""
+
+#: includes/class-workspace.php:266
+msgid "SEO"
+msgstr ""
+
+#: admin/typography.php:42
+msgid "Sample button"
+msgstr ""
+
+#: admin/typography.php:38 kafash-editorial-enhancer-lite.php:958
+msgid "Sample heading"
+msgstr ""
+
+#: admin/typography.php:43
+msgid "Sample input"
+msgstr ""
+
+#: admin/typography.php:51
+msgid "Save typography"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1211
+msgid "Search failed. Try again or enter a value manually."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:661
+msgid "Search posts or pages by title or ID…"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:914
+msgid "Search products by name, SKU, or ID…"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1209
+msgid "Searching…"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:670
+msgid "Select a result to add it."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1194
+msgid "Select articles"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:657
+msgid "Select related articles and drag to reorder them."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1199
+msgid "Selected articles"
+msgstr ""
+
+#: includes/class-workspace.php:30
+msgid "Set a consistent accent for article headings."
+msgstr ""
+
+#: admin/workspace.php:121
+msgid "Set optional defaults for new articles."
+msgstr ""
+
+#: admin/workspace.php:44 includes/class-workspace.php:175
+msgid "Settings"
+msgstr ""
+
+#: includes/class-workspace.php:86 kafash-editorial-enhancer-lite.php:891
+msgid "Shadow"
+msgstr ""
+
+#: admin/workspace.php:107
+msgid "Shortcode"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1212
+msgid "Shortcode copied."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:905
+msgid "Shortcode examples:"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1208
+msgid "Shortcode generated."
+msgstr ""
+
+#: admin/workspace.php:49 includes/class-workspace.php:236
+msgid "Shortcode library"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1213
+msgid "Shortcode selected. Use your keyboard to copy it."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:689 kafash-editorial-enhancer-lite.php:788
+msgid "Shortcode:"
+msgstr ""
+
+#: includes/class-workspace.php:75 kafash-editorial-enhancer-lite.php:654
+msgid "Show excerpt (cards)"
+msgstr ""
+
+#: includes/class-workspace.php:87 kafash-editorial-enhancer-lite.php:900
+msgid "Show price"
+msgstr ""
+
+#: includes/class-workspace.php:88 kafash-editorial-enhancer-lite.php:903
+msgid "Show rating"
+msgstr ""
+
+#: includes/class-workspace.php:264
+msgid "Site locale"
+msgstr ""
+
+#: includes/class-workspace.php:120 kafash-editorial-enhancer-lite.php:732 kafash-editorial-enhancer-lite.php:894
+msgid "Soft"
+msgstr ""
+
+#: includes/class-workspace.php:113 kafash-editorial-enhancer-lite.php:740 kafash-editorial-enhancer-lite.php:878
+msgid "Solid"
+msgstr ""
+
+#: includes/class-workspace.php:117 kafash-editorial-enhancer-lite.php:863
+msgid "Split"
+msgstr ""
+
+#: includes/class-workspace.php:110 kafash-editorial-enhancer-lite.php:806
+msgid "Stack rows"
+msgstr ""
+
+#: admin/workspace.php:26
+msgid "Start with an article"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:896
+msgid "Strong"
+msgstr ""
+
+#: includes/class-workspace.php:72 kafash-editorial-enhancer-lite.php:640
+msgid "Style"
+msgstr ""
+
+#: admin/workspace.php:123
+msgid "Support"
+msgstr ""
+
+#: admin/workspace.php:115
+msgid "System information"
+msgstr ""
+
+#: admin/workspace.php:113 admin/workspace.php:19
+msgid "System overview"
+msgstr ""
+
+#: includes/class-workspace.php:62 kafash-editorial-enhancer-lite.php:783
+msgid "TOC style"
+msgstr ""
+
+#: includes/class-workspace.php:58 kafash-editorial-enhancer-lite.php:764
+msgid "TOC title"
+msgstr ""
+
+#: includes/class-workspace.php:24 kafash-editorial-enhancer-lite.php:1281 kafash-editorial-enhancer-lite.php:1398 kafash-editorial-enhancer-lite.php:588 kafash-editorial-enhancer-lite.php:986 kafash-editorial-enhancer-lite.php:987
+msgid "Table of Contents"
+msgstr ""
+
+#: includes/class-workspace.php:77 kafash-editorial-enhancer-lite.php:797
+msgid "Table style"
+msgstr ""
+
+#: includes/class-workspace.php:27
+msgid "Tables"
+msgstr ""
+
+#: includes/class-workspace.php:96 kafash-editorial-enhancer-lite.php:736
+msgid "Text color (optional)"
+msgstr ""
+
+#: admin/workspace.php:126
+msgid "Text selected. Copy it using your keyboard."
+msgstr ""
+
+#: includes/class-workspace.php:264
+msgid "Theme"
+msgstr ""
+
+#: admin/typography.php:30
+msgid "Theme mode leaves typography to the surrounding page. Overrides affect only the plugin’s Table of Contents, FAQ, Related Posts and Product Box."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1205
+msgid "This article is already selected or the list is full."
+msgstr ""
+
+#: includes/class-workspace.php:71 kafash-editorial-enhancer-lite.php:629
+msgid "Title"
+msgstr ""
+
+#: includes/class-workspace.php:237
+msgid "Tools & diagnostics"
+msgstr ""
+
+#: includes/class-workspace.php:105 kafash-editorial-enhancer-lite.php:777
+msgid "Top of content"
+msgstr ""
+
+#: includes/class-workspace.php:124 kafash-editorial-enhancer-lite.php:751
+msgid "Top → Bottom"
+msgstr ""
+
+#: admin/typography.php:7 admin/workspace.php:70
+msgid "Typography Settings"
+msgstr ""
+
+#: includes/class-workspace.php:254
+msgid "Unavailable"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:929
+msgid "Use"
+msgstr ""
+
+#: admin/workspace.php:95
+msgid "Use an empty quote text color"
+msgstr ""
+
+#: includes/class-workspace.php:264
+msgid "User locale"
+msgstr ""
+
+#: admin/typography.php:31
+msgid "Vazirmatn is bundled locally. Custom mode uses an existing font with a system fallback."
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:1196 kafash-editorial-enhancer-lite.php:2168 kafash-editorial-enhancer-lite.php:2226
+msgid "View product"
+msgstr ""
+
+#: includes/class-workspace.php:253
+msgid "WooCommerce"
+msgstr ""
+
+#: admin/workspace.php:41 admin/workspace.php:62
+msgid "WooCommerce is active."
+msgstr ""
+
+#: includes/class-workspace.php:251
+msgid "WordPress"
+msgstr ""
+
+#: admin/workspace.php:12
+msgid "Workspace sections"
+msgstr ""
+
+#: admin/workspace.php:87
+msgid "Yes"
+msgstr ""
+
+#: kafash-editorial-enhancer-lite.php:668
+msgid "You can enter an ID manually and reorder the list."
+msgstr ""
+
+#: includes/class-workspace.php:109 kafash-editorial-enhancer-lite.php:800
+msgid "Zebra (stronger grid)"
+msgstr ""
